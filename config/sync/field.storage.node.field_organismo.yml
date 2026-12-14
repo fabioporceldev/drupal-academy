@@ -1,0 +1,20 @@
+uuid: a55bbe77-fdf3-4d2c-9577-9a1e80d5f5c2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_organismo
+field_name: field_organismo
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

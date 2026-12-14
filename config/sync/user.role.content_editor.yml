@@ -2,9 +2,12 @@ uuid: c1fa4c12-d5e1-4301-93a2-2a6219a1fdaf
 langcode: en
 status: true
 dependencies:
+  config:
+    - filter.format.simple
   module:
     - contextual
     - file
+    - filter
     - navigation
     - node
     - path
@@ -25,6 +28,7 @@ permissions:
   - 'create url aliases'
   - 'delete own files'
   - 'revert all revisions'
+  - 'use text format simple'
   - 'view all revisions'
   - 'view own unpublished content'
   - 'view the administration theme'

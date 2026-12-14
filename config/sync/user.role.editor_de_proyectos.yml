@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - block_content.type.basic
+    - filter.format.simple
     - node.type.article
     - node.type.evento_de_prueba
     - node.type.page
@@ -12,6 +13,7 @@ dependencies:
     - taxonomy.vocabulary.tecnologias
   module:
     - block_content
+    - filter
     - node
     - taxonomy
 id: editor_de_proyectos
@@ -45,6 +47,7 @@ permissions:
   - 'edit terms in tecnologias'
   - 'revert any basic block content revisions'
   - 'revert term revisions in tecnologias'
+  - 'use text format simple'
   - 'view any basic block content history'
   - 'view article revisions'
   - 'view evento_de_prueba revisions'

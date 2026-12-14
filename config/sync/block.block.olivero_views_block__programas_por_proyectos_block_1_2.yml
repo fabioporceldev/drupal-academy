@@ -1,0 +1,30 @@
+uuid: f34a9974-4d18-4149-928e-3ff203a1b1d6
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.programas_por_proyectos
+  module:
+    - system
+    - views
+  theme:
+    - olivero
+id: olivero_views_block__programas_por_proyectos_block_1_2
+theme: olivero
+region: sidebar
+weight: 0
+provider: null
+plugin: 'views_block:programas_por_proyectos-block_1'
+settings:
+  id: 'views_block:programas_por_proyectos-block_1'
+  label: ''
+  label_display: visible
+  provider: views
+  context_mapping: {  }
+  views_label: ''
+  items_per_page: 5
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/proyecto/*'

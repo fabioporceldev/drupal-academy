@@ -1,0 +1,117 @@
+uuid: aafbd674-5808-405c-94e2-462edfb9bab8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.proyecto.field_comentarios
+    - field.field.node.proyecto.field_con_revisiones
+    - field.field.node.proyecto.field_descripcion
+    - field.field.node.proyecto.field_en_curso
+    - field.field.node.proyecto.field_evolucion
+    - field.field.node.proyecto.field_fecha_fin
+    - field.field.node.proyecto.field_fecha_incion
+    - field.field.node.proyecto.field_memoria
+    - field.field.node.proyecto.field_organismo
+    - field.field.node.proyecto.field_titulo_del_contenido
+    - node.type.proyecto
+  module:
+    - datetime
+    - file
+    - user
+id: node.proyecto.default
+targetEntityType: node
+bundle: proyecto
+mode: default
+content:
+  field_comentarios:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_con_revisiones:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_descripcion:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_en_curso:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_evolucion:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  field_fecha_fin:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_fecha_incion:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_memoria:
+    type: file_default
+    label: above
+    settings:
+      use_description_as_link_text: true
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_organismo:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_titulo_del_contenido:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

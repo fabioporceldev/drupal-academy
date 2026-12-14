@@ -1,0 +1,21 @@
+uuid: c89f893e-9c22-49a9-a1d9-f333e1d66ad2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_con_revisiones
+    - node.type.proyecto
+id: node.proyecto.field_con_revisiones
+field_name: field_con_revisiones
+entity_type: node
+bundle: proyecto
+label: 'Con revisiones'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

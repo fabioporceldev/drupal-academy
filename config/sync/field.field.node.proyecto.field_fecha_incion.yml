@@ -1,0 +1,21 @@
+uuid: fc4240bc-8a8a-41a6-9fa5-31ec52a16685
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fecha_incion
+    - node.type.proyecto
+  module:
+    - datetime
+id: node.proyecto.field_fecha_incion
+field_name: field_fecha_incion
+entity_type: node
+bundle: proyecto
+label: 'Fecha incion'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

@@ -1,0 +1,24 @@
+uuid: 8c86e174-de1a-4394-9bb4-3519cca46dbf
+langcode: en
+status: false
+dependencies:
+  config:
+    - views.view.proyectos_en_curso
+  module:
+    - views
+  theme:
+    - olivero
+id: olivero_views_block__proyectos_en_curso_block_1
+theme: olivero
+region: header
+weight: 0
+provider: null
+plugin: 'views_block:proyectos_en_curso-block_1'
+settings:
+  id: 'views_block:proyectos_en_curso-block_1'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+  items_per_page: null
+visibility: {  }
