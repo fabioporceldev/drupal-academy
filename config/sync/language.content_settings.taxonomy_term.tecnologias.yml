@@ -1,0 +1,18 @@
+uuid: 5d1cfb23-ba9b-4aa9-b445-e3ee02905d24
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tecnologias
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: taxonomy_term.tecnologias
+target_entity_type_id: taxonomy_term
+target_bundle: tecnologias
+default_langcode: site_default
+language_alterable: false

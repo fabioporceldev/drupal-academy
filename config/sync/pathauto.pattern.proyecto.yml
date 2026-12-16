@@ -1,0 +1,23 @@
+uuid: 076f189a-e0b2-4816-b639-375156de0a68
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.proyecto
+  module:
+    - node
+id: proyecto
+label: Proyecto
+type: 'canonical_entities:node'
+pattern: '/proyecto/[node:nid]'
+selection_criteria:
+  ce8d3fc2-b764-43c3-b581-8466be7d68ae:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      proyecto: proyecto
+selection_logic: and
+weight: -5
+relationships: {  }

@@ -1,0 +1,23 @@
+uuid: 902762ef-eb02-4687-8993-37fb15bc83a9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_valor
+    - paragraphs.paragraphs_type.evolucion
+id: paragraph.evolucion.field_valor
+field_name: field_valor
+entity_type: paragraph
+bundle: evolucion
+label: Valor
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

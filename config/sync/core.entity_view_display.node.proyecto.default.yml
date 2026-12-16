@@ -1,0 +1,267 @@
+uuid: aafbd674-5808-405c-94e2-462edfb9bab8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.proyecto.field_comentarios
+    - field.field.node.proyecto.field_con_revisiones
+    - field.field.node.proyecto.field_descripcion
+    - field.field.node.proyecto.field_en_curso
+    - field.field.node.proyecto.field_evolucion
+    - field.field.node.proyecto.field_fecha_fin
+    - field.field.node.proyecto.field_fecha_incion
+    - field.field.node.proyecto.field_memoria
+    - field.field.node.proyecto.field_organismo
+    - field.field.node.proyecto.field_titulo_del_contenido
+    - node.type.proyecto
+    - views.view.programas_por_proyectos
+  module:
+    - layout_builder
+    - layout_discovery
+    - user
+    - views
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_threecol_section
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+          column_widths: 33-34-33
+        components:
+          1bcbfba8-2a97-4cf9-8b49-c540b8fa7db2:
+            uuid: 1bcbfba8-2a97-4cf9-8b49-c540b8fa7db2
+            region: first
+            configuration:
+              id: 'field_block:node:proyecto:field_en_curso'
+              label: 'En curso'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: boolean
+                label: inline
+                settings:
+                  format: yes-no
+                  format_custom_false: ''
+                  format_custom_true: ''
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          895e19ac-e674-449f-a66f-7c8e510eb541:
+            uuid: 895e19ac-e674-449f-a66f-7c8e510eb541
+            region: second
+            configuration:
+              id: 'field_block:node:proyecto:field_fecha_incion'
+              label: 'Fecha incio'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: datetime_plain
+                label: above
+                settings:
+                  timezone_override: ''
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          bc0d99ac-670f-4034-85d1-0b6e549d1e7f:
+            uuid: bc0d99ac-670f-4034-85d1-0b6e549d1e7f
+            region: third
+            configuration:
+              id: 'field_block:node:proyecto:field_fecha_fin'
+              label: 'Fecha fin'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: datetime_plain
+                label: above
+                settings:
+                  timezone_override: ''
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+      -
+        layout_id: layout_twocol_section
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+          column_widths: 50-50
+        components:
+          c4097d80-a512-4a77-a8ea-e2fc55d19080:
+            uuid: c4097d80-a512-4a77-a8ea-e2fc55d19080
+            region: first
+            configuration:
+              id: 'field_block:node:proyecto:field_organismo'
+              label: Organismo
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: inline
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          368aeb1e-46d8-45ae-9cc2-e965df4c75d8:
+            uuid: 368aeb1e-46d8-45ae-9cc2-e965df4c75d8
+            region: second
+            configuration:
+              id: 'field_block:node:proyecto:field_memoria'
+              label: Memoria
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: file_default
+                label: above
+                settings:
+                  use_description_as_link_text: true
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+        components:
+          e5cd253e-3363-41d1-a413-2935e6b47cf9:
+            uuid: e5cd253e-3363-41d1-a413-2935e6b47cf9
+            region: content
+            configuration:
+              id: 'field_block:node:proyecto:field_descripcion'
+              label: Descripción
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: basic_string
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+      -
+        layout_id: layout_twocol_section
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+          column_widths: 50-50
+        components:
+          a5253b56-3375-400f-a5f3-3deab4572a66:
+            uuid: a5253b56-3375-400f-a5f3-3deab4572a66
+            region: first
+            configuration:
+              id: 'field_block:node:proyecto:field_evolucion'
+              label: Evolucion
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          150f293b-cc4d-41ec-a0c4-9acbe014822e:
+            uuid: 150f293b-cc4d-41ec-a0c4-9acbe014822e
+            region: first
+            configuration:
+              id: 'field_block:node:proyecto:field_evolucion'
+              label: Evolucion
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+          19a7abd3-ceef-48b3-9b5e-b26dabeefaee:
+            uuid: 19a7abd3-ceef-48b3-9b5e-b26dabeefaee
+            region: second
+            configuration:
+              id: 'field_block:node:proyecto:field_comentarios'
+              label: Comentarios
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: basic_string
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+        components:
+          46d985d7-09db-48e9-a128-da229d102a6c:
+            uuid: 46d985d7-09db-48e9-a128-da229d102a6c
+            region: content
+            configuration:
+              id: 'views_block:programas_por_proyectos-block_1'
+              label: ''
+              label_display: visible
+              provider: views
+              context_mapping: {  }
+              views_label: ''
+              items_per_page: null
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+id: node.proyecto.default
+targetEntityType: node
+bundle: proyecto
+mode: default
+content: {  }
+hidden:
+  field_comentarios: true
+  field_con_revisiones: true
+  field_descripcion: true
+  field_en_curso: true
+  field_evolucion: true
+  field_fecha_fin: true
+  field_fecha_incion: true
+  field_memoria: true
+  field_organismo: true
+  field_titulo_del_contenido: true
+  langcode: true
+  links: true

@@ -1,0 +1,8 @@
+uuid: a9a1a7a7-9732-40ba-8e7a-d82b1303a721
+langcode: en
+status: true
+dependencies: {  }
+id: card
+label: Card
+revision: false
+description: null

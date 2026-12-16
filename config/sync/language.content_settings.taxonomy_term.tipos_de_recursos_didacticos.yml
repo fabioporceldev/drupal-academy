@@ -1,0 +1,18 @@
+uuid: 9230d8be-ecc0-412b-adf3-00d1b548d30e
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipos_de_recursos_didacticos
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: taxonomy_term.tipos_de_recursos_didacticos
+target_entity_type_id: taxonomy_term
+target_bundle: tipos_de_recursos_didacticos
+default_langcode: site_default
+language_alterable: false

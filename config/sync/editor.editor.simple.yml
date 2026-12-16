@@ -1,0 +1,36 @@
+uuid: a42e4765-7146-45f2-9dae-f3d7746c20b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.simple
+  module:
+    - ckeditor5
+format: simple
+editor: ckeditor5
+settings:
+  toolbar:
+    items:
+      - heading
+      - bold
+      - italic
+      - underline
+      - strikethrough
+      - bulletedList
+      - numberedList
+  plugins:
+    ckeditor5_heading:
+      enabled_headings:
+        - heading2
+        - heading3
+        - heading4
+        - heading5
+        - heading6
+    ckeditor5_list:
+      properties:
+        reversed: true
+        startIndex: true
+        styles: true
+      multiBlock: true
+image_upload:
+  status: false

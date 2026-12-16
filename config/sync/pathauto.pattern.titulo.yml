@@ -1,0 +1,23 @@
+uuid: ccfab576-c2f9-438b-b9a6-042920e288c8
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.article
+  module:
+    - node
+id: titulo
+label: Titulo
+type: 'canonical_entities:node'
+pattern: '/[node:author][node:field_categoria_de_post]'
+selection_criteria:
+  a9602e48-0a72-472a-868d-ee937e4ed788:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      article: article
+selection_logic: and
+weight: -5
+relationships: {  }

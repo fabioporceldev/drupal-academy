@@ -1,4 +1,3 @@
-# Local development services.
 #
 # The development.services.yml file allows the developer to override
 # container parameters for debugging.

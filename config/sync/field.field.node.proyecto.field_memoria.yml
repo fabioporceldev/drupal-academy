@@ -1,0 +1,27 @@
+uuid: fd2b36a6-7c39-46df-b64f-7d6c1c55d5e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_memoria
+    - node.type.proyecto
+  module:
+    - file
+id: node.proyecto.field_memoria
+field_name: field_memoria
+entity_type: node
+bundle: proyecto
+label: Memoria
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: txt
+  max_filesize: ''
+  description_field: false
+field_type: file

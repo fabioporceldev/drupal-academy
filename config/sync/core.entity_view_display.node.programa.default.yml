@@ -1,0 +1,76 @@
+uuid: 893c8416-4dae-4afc-8b61-4615d92ff047
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.programa.field_descripcion
+    - field.field.node.programa.field_estado
+    - field.field.node.programa.field_evolucion
+    - field.field.node.programa.field_fecha_fin
+    - field.field.node.programa.field_fecha_incion
+    - field.field.node.programa.field_proyecto_al_que_pertenece
+    - node.type.programa
+  module:
+    - datetime
+    - user
+id: node.programa.default
+targetEntityType: node
+bundle: programa
+mode: default
+content:
+  field_descripcion:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_estado:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_evolucion:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  field_fecha_fin:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_fecha_incion:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_proyecto_al_que_pertenece:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

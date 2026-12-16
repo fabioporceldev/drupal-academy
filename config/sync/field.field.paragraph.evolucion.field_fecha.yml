@@ -1,0 +1,21 @@
+uuid: 9936a222-d9f2-4273-94ea-e243cd7ad1b2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_fecha
+    - paragraphs.paragraphs_type.evolucion
+  module:
+    - datetime
+id: paragraph.evolucion.field_fecha
+field_name: field_fecha
+entity_type: paragraph
+bundle: evolucion
+label: Fecha
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime
