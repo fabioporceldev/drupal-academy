@@ -1,0 +1,15 @@
+uuid: fd97b642-5423-44d2-8d55-11073ece32b0
+langcode: en
+status: true
+dependencies: {  }
+name: card
+label: Card
+effects:
+  718bbb2a-f43c-4c52-9462-297bfe8e47ea:
+    uuid: 718bbb2a-f43c-4c52-9462-297bfe8e47ea
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 600
+      height: 400
+      anchor: center-center

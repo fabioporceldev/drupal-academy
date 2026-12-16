@@ -1,0 +1,22 @@
+uuid: 047ec84b-02ff-43a5-84c4-1214d8220849
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.card
+    - field.storage.block_content.field_texto
+  module:
+    - text
+id: block_content.card.field_texto
+field_name: field_texto
+entity_type: block_content
+bundle: card
+label: Texto
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long
